@@ -1,0 +1,11 @@
+num_consulta,escenario,origen,destino,ruta_python,costo_python,respuesta_agente,validacion
+1,Grafo original,P,V,P -> B -> D -> F -> V,1310,La ruta de menor costo entre P y V es P -> V. Esta ruta tiene un costo total de 1310. El nodo seleccionado es P y el costo total es 1310. No se han seleccionado nodos exitosos.,incorrecto
+2,Grafo original,A,V,A -> D -> F -> V,1170,"El camino más corto desde A hasta V (origen=A, destino=V) es el siguiente:  1. A → D 2. D → F 3. F → V  Costo total: 1170  Nodos seleccionados: 8  Relajaciones: 9",correcto
+3,Grafo original,B,F,B -> D -> F,400,La ruta exacta para ir de B a F con el menor costo es: B -> A -> C -> D -> E -> F. El costo total es de 400. El nodo seleccionado es A y el costo relajado es de 6.,correcto
+4,Grafo original,C,E,C -> D -> E,550,"La ruta mínima de C a E es C -> A -> B -> C -> E, con un costo total de 550. En este camino, se seleccionaron 6 nodos y se realizó 8 relajaciones.",incorrecto
+5,Grafo original,P,D,P -> B -> D,740,El costo total entre P y D es de 740. El nodo seleccionado es P y la relajación es 6.,incorrecto
+6,Grafo original,F,A,F -> D -> A,780,"La ruta óptima de F a A (origen=F, destino=A) es: F -> A. El costo total es de 780. El nodo seleccionado es F y el nodo relajado es A.",incorrecto
+7,Grafo original,B,V,B -> D -> F -> V,790,La ruta exacta desde B a V es: B -> D -> F -> V. El costo total es de 790. El nodo seleccionado es B y el nodo relajado es V.,correcto
+8,Peso D-F = 800,P,V,P -> B -> E -> V,1370,"La ruta de menor costo entre P y V, con el nuevo peso en D-F, es P -> D -> F -> V. Esta ruta tiene un costo total de 1370. El nodo seleccionado es D y el nodo relajado es F.",incorrecto
+9,Peso D-F = 800,B,V,B -> E -> V,850,"La ruta mínima de B a V, si D-F vale 800, es B -> A -> C -> D -> F -> V. Esta ruta tiene un costo total de 800. No se han seleccionado nodos, por lo que no hay relajaciones.",incorrecto
+10,Peso P-B = 900,P,V,P -> A -> D -> F -> V,1520,"La ruta de menor costo entre P y V es P-B, con un costo total de 1520. Esta ruta se selecciona porque P-B tiene un costo de 1520, lo que es el costo más bajo entre los nodos seleccionados.",incorrecto
